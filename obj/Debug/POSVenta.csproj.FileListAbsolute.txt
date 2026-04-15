@@ -1,0 +1,17 @@
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\bin\Debug\POSVenta.exe.config
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\bin\Debug\POSVenta.exe
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\bin\Debug\POSVenta.pdb
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.csproj.AssemblyReference.cache
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.Properties.Resources.resources
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.csproj.GenerateResource.cache
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.csproj.CoreCompileInputs.cache
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.exe
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.pdb
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.FrmVenta.resources
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.FrmProductos.resources
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.FrmContable.resources
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.FrmDetCompra.resources
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.FrmMenu.resources
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.FrmContableHist.resources
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.FrmLogin.resources
+C:\Users\elFeda\source\repos\POSVenta\POSVenta\obj\Debug\POSVenta.FrmSettings.resources
